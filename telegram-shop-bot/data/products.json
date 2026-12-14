@@ -1,0 +1,7 @@
+[
+  {"sku": "TSH-BLK-M",  "name": "T-shirt noir (M)",       "price_tnd": 35.000, "stock": 14},
+  {"sku": "TSH-WHT-L",  "name": "T-shirt blanc (L)",      "price_tnd": 35.000, "stock": 6},
+  {"sku": "HOOD-GRY-L", "name": "Sweat à capuche gris (L)", "price_tnd": 89.900, "stock": 3},
+  {"sku": "CAP-RED",    "name": "Casquette rouge",        "price_tnd": 22.500, "stock": 9},
+  {"sku": "MUG-LOGO",   "name": "Mug avec logo",          "price_tnd": 18.000, "stock": 0}
+]

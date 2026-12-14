@@ -1,0 +1,7 @@
+﻿product_id,name,site,kind,previous_price,new_price,checked_at,detail,url
+phone-x5,Smartphone X5 128 Go,electro-demo,price_drop,649.0,599.0,2026-12-10 09:00,promo shown on page,https://shop.example/electro/phone-x5
+usb-64,Clé USB 64 Go,electro-demo,price_increase,25.5,27.9,2026-12-10 09:00,,https://shop.example/electro/usb-64
+printer-ij200,Imprimante jet d'encre IJ-200,electro-demo,out_of_stock,329.0,329.0,2026-12-10 09:00,,https://shop.example/electro/printer-ij200
+leather-jacket,Veste en cuir,mode-demo,price_drop,459.0,389.0,2026-12-10 09:00,promo shown on page,https://shop.example/mode/leather-jacket
+running-shoes,Baskets running,mode-demo,back_in_stock,189.0,189.0,2026-12-10 09:00,,https://shop.example/mode/running-shoes
+handbag,Sac à main,mode-demo,parse_error,145.5,,2026-12-10 09:00,price not found with selector 'p.product-price ins.now' (page layout changed?),https://shop.example/mode/handbag

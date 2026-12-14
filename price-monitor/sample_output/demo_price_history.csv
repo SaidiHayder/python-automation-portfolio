@@ -1,0 +1,15 @@
+checked_at,product_id,site,name,price,old_price,in_stock,status,error,url
+2026-12-09 09:00,phone-x5,electro-demo,Smartphone X5 128 Go,649.0,,True,ok,,https://shop.example/electro/phone-x5
+2026-12-09 09:00,earbuds-bt20,electro-demo,Écouteurs sans fil BT-20,89.9,,True,ok,,https://shop.example/electro/earbuds-bt20
+2026-12-09 09:00,usb-64,electro-demo,Clé USB 64 Go,25.5,,True,ok,,https://shop.example/electro/usb-64
+2026-12-09 09:00,printer-ij200,electro-demo,Imprimante jet d'encre IJ-200,329.0,,True,ok,,https://shop.example/electro/printer-ij200
+2026-12-09 09:00,leather-jacket,mode-demo,Veste en cuir,459.0,,True,ok,,https://shop.example/mode/leather-jacket
+2026-12-09 09:00,running-shoes,mode-demo,Baskets running,189.0,,False,ok,,https://shop.example/mode/running-shoes
+2026-12-09 09:00,handbag,mode-demo,Sac à main,145.5,,True,ok,,https://shop.example/mode/handbag
+2026-12-10 09:00,phone-x5,electro-demo,Smartphone X5 128 Go,599.0,649.0,True,ok,,https://shop.example/electro/phone-x5
+2026-12-10 09:00,earbuds-bt20,electro-demo,Écouteurs sans fil BT-20,89.9,,True,ok,,https://shop.example/electro/earbuds-bt20
+2026-12-10 09:00,usb-64,electro-demo,Clé USB 64 Go,27.9,,True,ok,,https://shop.example/electro/usb-64
+2026-12-10 09:00,printer-ij200,electro-demo,Imprimante jet d'encre IJ-200,329.0,,False,ok,,https://shop.example/electro/printer-ij200
+2026-12-10 09:00,leather-jacket,mode-demo,Veste en cuir,389.0,459.0,True,ok,,https://shop.example/mode/leather-jacket
+2026-12-10 09:00,running-shoes,mode-demo,Baskets running,189.0,,True,ok,,https://shop.example/mode/running-shoes
+2026-12-10 09:00,handbag,mode-demo,,,,,parse_error,price not found with selector 'p.product-price ins.now' (page layout changed?),https://shop.example/mode/handbag

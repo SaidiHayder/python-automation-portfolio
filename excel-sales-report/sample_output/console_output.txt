@@ -1,0 +1,10 @@
+   232  Lignes lues dans le fichier
+     3  Lignes vides et ligne TOTAL supprimées
+     8  Doublons supprimés (même n° de commande)
+   129  Villes et produits harmonisés (majuscules, espaces, variantes)
+     1  Date illisible : ligne écartée
+     3  Quantité manquante : ligne écartée
+     1  Quantité négative ou nulle (retour ?) : ligne écartée
+     6  Prix manquant complété avec le prix habituel du produit
+   216  Lignes propres dans le rapport
+Report written to output/sales_report_2026-12-10.xlsx

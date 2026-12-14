@@ -1,0 +1,9 @@
+[
+  {"id": "phone-x5",       "site": "electro-demo", "page": "electro-phone-x5.html",       "url": "https://shop.example/electro/phone-x5"},
+  {"id": "earbuds-bt20",   "site": "electro-demo", "page": "electro-earbuds-bt20.html",   "url": "https://shop.example/electro/earbuds-bt20"},
+  {"id": "usb-64",         "site": "electro-demo", "page": "electro-usb-64.html",         "url": "https://shop.example/electro/usb-64"},
+  {"id": "printer-ij200",  "site": "electro-demo", "page": "electro-printer-ij200.html",  "url": "https://shop.example/electro/printer-ij200"},
+  {"id": "leather-jacket", "site": "mode-demo",    "page": "mode-leather-jacket.html",    "url": "https://shop.example/mode/leather-jacket"},
+  {"id": "running-shoes",  "site": "mode-demo",    "page": "mode-running-shoes.html",     "url": "https://shop.example/mode/running-shoes"},
+  {"id": "handbag",        "site": "mode-demo",    "page": "mode-handbag.html",           "url": "https://shop.example/mode/handbag"}
+]

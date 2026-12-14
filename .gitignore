@@ -1,0 +1,9 @@
+﻿__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+~$*.xlsx
+.env*
+!.env.example
+LAUNCH_PACK_TODAY.md
+offer-and-profiles/upwork_mercor_profiles_and_proposals.md

@@ -1,0 +1,233 @@
+﻿N° Commande ;DATE;ville client;Produit;Qté;Prix unitaire;mode
+CMD-5001;2026-12-01;Tunis;T-shirt basique; 1 ;35.000 TND;Livraison
+CMD-5002;01/12/2026;Sfax;T-shirt basique;1;35.000 TND;Retrait
+CMD-5003;01-12-2026;TUNIS;TOTE BAG;1;15.500 TND;Retrait
+CMD-5004;2026-12-01;Tunis;T-shirt basique;1;35;livraison
+CMD-5005;01/12/2026;Gafsa;Casquette;1;22.5;Retrait
+CMD-5006;01-12-2026;nabeul;Casquette;1;22,500 DT;livraison
+CMD-5007;01-12-2026;Tunis;Casquette;1;22,500;Livraison
+CMD-5008;2026-12-01;nabeul;  tote bag ;1;15.5;livraison
+CMD-5009;01/12/2026 16:49;Tunis ;T-shirt basique;2;35,000 DT;Livraison
+CMD-5010;01/12/2026;Nabeul;Casquette;3;22,500 DT;Retrait
+CMD-5011;2026-12-01;Sfax;COUSSIN IMPRIMÉ;5;29,900;livraison
+CMD-5012;01-12-2026;Sfax;T-shirt basique;1;35,000 DT;livraison
+CMD-5013;01-12-2026;Sfax;Tote bag;1;15.500 TND;Livraison
+CMD-5014;01-12-2026; Tunis;Sweat à capuche;4;89,900 DT;Retrait
+CMD-5195;10-12-2026;TUNIS;Mug personnalisé;1;18;Retrait
+CMD-5015;2026/12/01;Sousse;  coussin imprimé ;1;29,900;Livraison
+CMD-5016;2026/12/01;Gafsa;Tote bag;2;15.500 TND;Livraison
+CMD-5017;01/12/2026;Tunis;T-SHIRT BASIQUE;2;35,000 DT;Livraison
+CMD-5018;2026/12/01; Tunis;Tote bag;-1;15.500 TND;Livraison
+CMD-5019;2026/12/01;Tunis;Tote bag;1;15,500 DT;livraison
+CMD-5020;2026-12-01;gafsa;T-shirt basique;3;35,000 DT;Retrait
+CMD-5021;01/12/2026 13:15;tunis;Tote bag;3;15.5;Livraison
+CMD-5022;2026-12-01;tunis;Casquette;1;22,500;Retrait
+CMD-5023;01/12/2026 13:52;Monastir;Casquette;5;22,500 DT;Livraison
+CMD-5212;10-12-2026;sousse;  mug personnalisé ;1;18,000;livraison
+CMD-5024;2026-12-01;Tunis;Mug personnalisé;1;18,000 DT;livraison
+CMD-5025;2026/12/02; Tunis;T-shirt basique; 3 ;35,000 DT;livraison
+CMD-5026;02-12-2026;Tunis ;CASQUETTE;1;22.500 TND;Livraison
+CMD-5027;2026-12-02;Monastir;Casquette;5;22,500 DT;Livraison
+CMD-5028;02-12-2026;Tunis;Sweat à capuche;3;89,900 DT;livraison
+CMD-5029;02-12-2026;tunis;Coussin imprimé;4;29,900 DT;Livraison
+CMD-5030;2026/12/02;sousse;T-SHIRT BASIQUE;1;35,000 DT;Livraison
+CMD-5031;2026/12/02;Sousse;Tote bag; 1 ;15,500 DT;livraison
+CMD-5032;02/12/2026;Nabeul;CASQUETTE;2;22.5;Livraison
+CMD-5033;02/12/2026 15:06;Tunis;T-shirt basique;1;35,000 DT;Livraison
+CMD-5034;2026-12-02;nabeul;Coussin imprimé;4;29,900;livraison
+CMD-5035;2026-12-02;Nabeul;  t-shirt basique ;1;35.000 TND;Retrait
+CMD-5036;02-12-2026;Sousse;T-shirt basique;1;35,000;Retrait
+CMD-5037;02-12-2026;TUNIS;SWEAT À CAPUCHE;4;89,900 DT;Retrait
+CMD-5038;02/12/2026 16:26;sfax;Mug personnalisé; 1 ;18;livraison
+CMD-5039;02-12-2026;Tunis;Sweat à capuche;2;89.9;livraison
+CMD-5040;03/12/2026;Gafsa;Sweat à capuche;2;89.9;livraison
+CMD-5041;date inconnue;Soussa;Sweat à capuche;1;89,900 DT;Retrait
+CMD-5042;03/12/2026 11:53; Tunis;Mug personnalisé;2;18,000 DT;Livraison
+CMD-5043;2026-12-03;Sfax;T-shirt basique;3;35,000;Retrait
+CMD-5044;2026-12-03;Tunis;  sweat à capuche ;2;89,900;Retrait
+CMD-5045;03/12/2026;Bizerte;Casquette;1;22.500 TND;Retrait
+CMD-5046;03/12/2026 19:27;Bizerte;  tote bag ;1;15.500 TND;Livraison
+CMD-5047;03/12/2026;nabeul;T-shirt basique;1;35,000 DT;livraison
+CMD-5048;03/12/2026;Tunis ;T-shirt basique;2;35,000 DT;Retrait
+CMD-5049;03/12/2026 15:38;Sousse;COUSSIN IMPRIMÉ;2;29,900;Retrait
+CMD-5050;03/12/2026;Sousse;  tote bag ;2;15.500 TND;livraison
+CMD-5051;03/12/2026 15:54;Nabeul;Mug personnalisé;4;18,000;Livraison
+CMD-5052;03-12-2026;Bizerte;  casquette ;1;22,500;Retrait
+CMD-5053;2026-12-03;Nabeul;Tote bag; 1 ;15.5;Livraison
+CMD-5054;03/12/2026;sousse;Tote bag;3;15.500 TND;Livraison
+CMD-5055;03-12-2026;Sfax ;Coussin imprimé;1;29,900;Livraison
+CMD-5056;2026/12/03;Tunis;T-shirt basique; 1 ;35,000;livraison
+CMD-5057;03/12/2026 13:08;Nabeul;T-shirt basique;3;35,000 DT;livraison
+CMD-5058;2026/12/04;Sousse;T-SHIRT BASIQUE;;35,000;Retrait
+;;;;;;
+CMD-5059;04-12-2026;Gafsa;Casquette;5;22.500 TND;livraison
+CMD-5060;2026-12-04;bizerte;  t-shirt basique ;3;35,000;Retrait
+CMD-5061;04/12/2026;Bizerte;  t-shirt basique ;1;35.000 TND;Retrait
+CMD-5062;2026/12/04;Monastir;T-shirt basique;1;35,000;Retrait
+CMD-5063;04/12/2026;TUNIS;Tote bag;1;;livraison
+CMD-5064;04-12-2026;gafsa;Sweat à capuche;1;89.9;livraison
+CMD-5065;04/12/2026 12:09;Gafsa;T-shirt basique;1;35,000 DT;Livraison
+CMD-5066;04/12/2026 14:03;tunis;T-shirt basique;1;35,000;Livraison
+CMD-5067;04/12/2026 19:53;SFAX;Tote bag;4;15,500 DT;Retrait
+CMD-5068;2026-12-04;Sfax ;Tote bag; 1 ;15,500 DT;livraison
+CMD-5069;04/12/2026 16:06;Nabeul;Mug personnalisé;1;18.000 TND;Retrait
+CMD-5070;2026-12-04;Tunis;  casquette ;5;22,500;Livraison
+CMD-5071;2026/12/04;Tunis;T-shirt basique; 1 ;35,000 DT;Retrait
+CMD-5072;04/12/2026 16:44;Tunis;T-shirt basique;1;35.000 TND;livraison
+CMD-5073;04/12/2026;Nabeul;Coussin imprimé;1;29.9;Retrait
+CMD-5074;04-12-2026;Tunis;Casquette; 1 ;22,500 DT;Retrait
+CMD-5075;04/12/2026 14:30;Tunis;MUG PERSONNALISÉ;1;18;livraison
+CMD-5076;2026/12/04;Tunis;  tote bag ;2;15,500;Retrait
+CMD-5077;2026-12-04;Sfax;Casquette;;22,500 DT;Retrait
+CMD-5078;2026-12-05;Tunis;T-shirt basique;1;35;livraison
+CMD-5079;05/12/2026 18:15;Tunis;Casquette;2;22,500 DT;livraison
+CMD-5080;2026-12-05;Sfax ;Coussin imprimé;2;29,900 DT;livraison
+CMD-5081;2026-12-05;Tunis;CASQUETTE;5;22.500 TND;livraison
+CMD-5082;2026/12/05; Tunis;Casquette;3;22.500 TND;Livraison
+CMD-5083;05/12/2026 10:11;nabeul;  t-shirt basique ;1;35.000 TND;livraison
+CMD-5084;05-12-2026;Sfax;Tote bag;1;15,500 DT;Livraison
+CMD-5085;2026-12-05;Tunis ;Casquette;3;22.500 TND;livraison
+CMD-5086;05/12/2026 11:35;tunis;Casquette;2;22.500 TND;Retrait
+CMD-5087;05/12/2026;SFAX;Mug personnalisé;2;18,000;Retrait
+CMD-5088;2026/12/05;Tunis;SWEAT À CAPUCHE; 2 ;89,900;Retrait
+CMD-5089;2026-12-05;Sfax;Tote bag;1;15,500 DT;Livraison
+CMD-5090;2026/12/05;Sfax;Sweat à capuche;1;89,900 DT;Retrait
+CMD-5091;05/12/2026;Sfax;  mug personnalisé ;2;18,000 DT;Retrait
+CMD-5092;05-12-2026;Tunis;  mug personnalisé ;1;18,000;Retrait
+CMD-5093;05/12/2026;Sfax;T-shirt basique;1;35,000;Livraison
+CMD-5094;2026-12-05;Sousse;T-shirt basique;2;35;Livraison
+CMD-5095;05-12-2026;Tunis;Tote bag;1;15.5;livraison
+CMD-5168;08-12-2026;Sousse;Casquette;1;22,500 DT;Livraison
+CMD-5096;2026/12/05;Soussa;Coussin imprimé; 1 ;;livraison
+CMD-5021;01/12/2026 13:15;tunis;Tote bag;3;15.5;Livraison
+CMD-5097;05-12-2026;Tunis;T-shirt basique;2;35,000 DT;Retrait
+CMD-5098;2026-12-05; Tunis;Tote bag;1;15.5;livraison
+CMD-5099;2026-12-05;Sfax;T-shirt basique;1;35.000 TND;livraison
+CMD-5100;05/12/2026 15:20; Tunis;T-shirt basique;1;35.000 TND;livraison
+CMD-5101;2026-12-05;Tunis ;MUG PERSONNALISÉ;1;18.000 TND;Retrait
+CMD-5102;05/12/2026 16:44;Monastir;Sweat à capuche;2;89.900 TND;Livraison
+CMD-5218;2026-12-10;Nabeul;T-shirt basique;4;35,000 DT;livraison
+CMD-5103;05-12-2026;monastir;Mug personnalisé;1;18,000 DT;livraison
+CMD-5104;2026/12/05;monastir;Casquette;1;;Livraison
+CMD-5105;06/12/2026;Tunis;Casquette;3;22.5;livraison
+CMD-5106;06/12/2026;Nabeul;Casquette;1;22.5;Livraison
+CMD-5107;2026-12-06;TUNIS;T-shirt basique;2;35,000 DT;Livraison
+CMD-5108;2026-12-06;Gafsa;T-shirt basique;2;35,000 DT;livraison
+CMD-5109;06/12/2026 12:46;tunis;COUSSIN IMPRIMÉ;3;29.900 TND;livraison
+CMD-5110;2026-12-06;Binzart;CASQUETTE;1;22,500;livraison
+CMD-5111;06/12/2026 14:32;Sousse;SWEAT À CAPUCHE;1;89.9;livraison
+CMD-5112;06/12/2026;Tunis;Mug personnalisé;1;18,000;Retrait
+CMD-5113;2026/12/06;tunis;SWEAT À CAPUCHE; 5 ;89,900;Livraison
+CMD-5114;2026-12-06;Monastir;T-shirt basique;2;35.000 TND;livraison
+CMD-5115;06/12/2026 09:52;Sousse;  coussin imprimé ;1;29.9;Retrait
+CMD-5116;2026/12/06;Nabeul;Sweat à capuche;2;89,900;livraison
+CMD-5117;06-12-2026;bizerte;T-shirt basique;3;35,000 DT;Livraison
+CMD-5167;2026-12-08;bizerte;Sweat à capuche;1;89.900 TND;livraison
+CMD-5118;06/12/2026;Sousse;Tote bag; 1 ;;Retrait
+CMD-5119;06-12-2026;Tunis;Casquette; 1 ;22,500 DT;Livraison
+CMD-5120;2026/12/06;Tunis;T-shirt basique;1;35,000;Livraison
+CMD-5121;2026/12/06;Tunis;Casquette;2;22.5;Livraison
+CMD-5122;06-12-2026;monastir;T-SHIRT BASIQUE;3;35,000 DT;Retrait
+CMD-5123;06-12-2026;Sfax ;MUG PERSONNALISÉ; 3 ;18;Retrait
+;;;;;;
+CMD-5124;06-12-2026;sfax;Casquette;2;22.5;Retrait
+CMD-5125;06/12/2026 15:10;Nabeul;T-SHIRT BASIQUE;1;35,000;Livraison
+CMD-5126;06/12/2026 14:41;Tunis;Tote bag;2;15,500;livraison
+CMD-5127;06/12/2026 11:31;tunis;  t-shirt basique ;1;35.000 TND;livraison
+CMD-5128;06/12/2026 18:53;bizerte;  casquette ; 2 ;22.500 TND;Retrait
+CMD-5129;2026/12/07;Sfax;CASQUETTE;1;22,500 DT;Livraison
+CMD-5130;2026-12-07;Sfax;Casquette;2;22,500 DT;Retrait
+CMD-5131;07-12-2026;Tunis;T-SHIRT BASIQUE;1;35,000 DT;livraison
+CMD-5132;07-12-2026;Sfax;  coussin imprimé ;2;29,900 DT;livraison
+CMD-5133;2026-12-07;Sousse;Tote bag;1;15.5;livraison
+CMD-5134;07-12-2026;Soussa;SWEAT À CAPUCHE;1;89,900 DT;livraison
+CMD-5135;07/12/2026 15:25;Tunis ;Mug personnalisé; 1 ;18,000 DT;Livraison
+CMD-5136;07/12/2026;SFAX;Coussin imprimé;1;29,900;livraison
+CMD-5137;07/12/2026;Tunis;  t-shirt basique ;3;35,000;livraison
+CMD-5220;10-12-2026;Sfax;  casquette ;1;22,500;Retrait
+CMD-5138;07/12/2026;Tunis;Mug personnalisé;1;18,000;Livraison
+CMD-5139;07/12/2026;Monastir;T-shirt basique;3;35.000 TND;Retrait
+CMD-5140;07/12/2026;Sfax;CASQUETTE;1;22,500;Retrait
+CMD-5141;2026-12-07;gafsa;  coussin imprimé ;2;29,900 DT;Retrait
+CMD-5142;07-12-2026;Tunis;Coussin imprimé;1;29.900 TND;Retrait
+CMD-5143;07-12-2026;Tunis;SWEAT À CAPUCHE;4;89.9;livraison
+CMD-5144;2026-12-07;sfax;Tote bag;2;15,500;livraison
+CMD-5145;2026-12-07;Tunis ;T-SHIRT BASIQUE;1;;livraison
+CMD-5146;07-12-2026;Sousse;Mug personnalisé;2;18.000 TND;livraison
+CMD-5147;07/12/2026 10:27;Sfax;Casquette;5;22.500 TND;Retrait
+CMD-5148;2026-12-07;Monastir;MUG PERSONNALISÉ;1;18,000;Livraison
+CMD-5149;07/12/2026 18:55; Tunis;Mug personnalisé;1;18;Retrait
+CMD-5150;2026/12/07; Tunis;T-SHIRT BASIQUE;2;35,000 DT;Retrait
+CMD-5151;2026-12-07;Nabeul;  sweat à capuche ;1;89,900;livraison
+CMD-5152;2026/12/07;Nabeul;T-shirt basique;1;35;Retrait
+CMD-5153;2026-12-07;Nabeul;SWEAT À CAPUCHE;1;89.9;livraison
+CMD-5154;07-12-2026;Tunis;Sweat à capuche;2;89.900 TND;Retrait
+CMD-5155;2026-12-08;Sfax ;Mug personnalisé;2;18,000;Livraison
+CMD-5156;2026-12-08;sousse;T-shirt basique;3;35.000 TND;livraison
+CMD-5009;01/12/2026 16:49;Tunis ;T-shirt basique;2;35,000 DT;Livraison
+CMD-5157;08-12-2026;Gafsa;MUG PERSONNALISÉ;4;18.000 TND;Retrait
+CMD-5158;2026/12/08;Tunis;T-shirt basique;2;35,000;livraison
+CMD-5159;2026/12/08;sousse;T-shirt basique;2;35;Retrait
+CMD-5160;08-12-2026;Monastir;Tote bag;5;15,500 DT;Livraison
+CMD-5161;08/12/2026;Sfax;  t-shirt basique ;1;35.000 TND;livraison
+CMD-5162;2026-12-08;monastir;Casquette;1;22.500 TND;Retrait
+CMD-5163;2026/12/08;Monastir;T-shirt basique;2;35;livraison
+CMD-5164;08/12/2026 19:55;Nabeul;CASQUETTE;1;22,500 DT;Livraison
+CMD-5165;08/12/2026 11:45;Gafsa;Sweat à capuche;1;89,900;livraison
+CMD-5166;08/12/2026 13:41;Tunis;T-shirt basique;2;35,000 DT;livraison
+CMD-5167;2026-12-08;bizerte;Sweat à capuche;1;89.900 TND;livraison
+CMD-5168;08-12-2026;Sousse;Casquette;1;22,500 DT;Livraison
+CMD-5169;09-12-2026;Sfax;T-shirt basique;1;35,000;Retrait
+CMD-5170;09-12-2026;sfax;  t-shirt basique ;2;35,000 DT;Retrait
+CMD-5171;09/12/2026;Sfax;Tote bag;5;15,500 DT;Livraison
+CMD-5172;2026/12/09;SFAX;Coussin imprimé;4;29,900 DT;Retrait
+CMD-5173;2026/12/09;sfax;T-shirt basique;4;35;livraison
+CMD-5174;09/12/2026 15:14;Sfax;Tote bag;1;15.500 TND;Retrait
+CMD-5175;2026-12-09;monastir;T-shirt basique;2;35,000 DT;Retrait
+CMD-5176;2026-12-09;Sfax ;T-shirt basique;;35.000 TND;livraison
+CMD-5177;2026/12/09;Monastir;T-shirt basique;1;35,000 DT;livraison
+CMD-5178;2026-12-09;Sousse;Casquette;1;22.500 TND;livraison
+CMD-5179;09/12/2026 19:44;Sfax;T-shirt basique;5;;livraison
+CMD-5180;09/12/2026;Sfax ;TOTE BAG; 3 ;15,500 DT;Livraison
+CMD-5181;2026/12/09;Sfax;Mug personnalisé; 3 ;18,000 DT;Livraison
+CMD-5182;09-12-2026;Sousse;Sweat à capuche;2;89.900 TND;livraison
+CMD-5183;09/12/2026;TUNIS;  tote bag ;1;15,500 DT;Retrait
+CMD-5184;09/12/2026 12:32;Sfax;Mug personnalisé;1;18,000 DT;livraison
+CMD-5185;09/12/2026;monastir;Sweat à capuche; 3 ;89.9;livraison
+CMD-5186;09-12-2026;Tunis;Tote bag;3;15,500;livraison
+CMD-5187;09/12/2026;Soussa;T-shirt basique;2;35,000;Livraison
+CMD-5188;2026/12/09;Monastir;  coussin imprimé ;1;29,900 DT;livraison
+CMD-5189;09/12/2026 10:00;Tunis;Coussin imprimé; 2 ;29.9;Retrait
+CMD-5190;2026/12/09;TUNIS;Coussin imprimé; 3 ;29.900 TND;Livraison
+CMD-5191;2026/12/09;Monastir;T-SHIRT BASIQUE;2;35,000 DT;Livraison
+CMD-5192;09/12/2026;SFAX;T-shirt basique;1;35,000;Livraison
+CMD-5193;09/12/2026 19:25;bizerte;Tote bag;3;15,500 DT;Retrait
+CMD-5194;10-12-2026;Sfax;T-shirt basique;1;35,000 DT;livraison
+CMD-5195;10-12-2026;TUNIS;Mug personnalisé;1;18;Retrait
+CMD-5196;2026/12/10;Monastir;T-shirt basique;1;35.000 TND;Retrait
+CMD-5197;10/12/2026 18:10;Nabeul;TOTE BAG;3;15,500;Livraison
+CMD-5198;10/12/2026;Nabeul;T-SHIRT BASIQUE;4;35.000 TND;Livraison
+CMD-5199;2026/12/10;Sfax;Mug personnalisé;4;18.000 TND;Livraison
+CMD-5200;2026/12/10;nabeul;Casquette;2;22,500 DT;Retrait
+CMD-5201;2026/12/10;Tunis ;  casquette ;4;22,500;livraison
+CMD-5202;2026/12/10;Bizerte;Sweat à capuche;1;89.900 TND;livraison
+CMD-5203;10/12/2026;Monastir;  t-shirt basique ; 1 ;35,000 DT;Retrait
+CMD-5204;10/12/2026;Soussa;  mug personnalisé ;2;18;Livraison
+CMD-5205;2026-12-10;sfax;TOTE BAG; 3 ;15.500 TND;livraison
+CMD-5206;10/12/2026 09:49;tunis;T-SHIRT BASIQUE;1;35,000 DT;livraison
+CMD-5207;10-12-2026;sousse;Sweat à capuche;2;89.900 TND;Retrait
+CMD-5208;10/12/2026;Sousse;Casquette;2;22.5;livraison
+CMD-5209;10/12/2026; Tunis;Tote bag;1;15.5;Retrait
+CMD-5210;2026/12/10;Bizerte;TOTE BAG;2;15,500 DT;livraison
+CMD-5211;10/12/2026;nabeul;Coussin imprimé;1;29.9;Livraison
+CMD-5212;10-12-2026;sousse;  mug personnalisé ;1;18,000;livraison
+CMD-5213;2026/12/10;Gafsa;Coussin imprimé;2;29.900 TND;livraison
+CMD-5214;2026/12/10;Sfax ;Sweat à capuche;4;89.9;Retrait
+CMD-5215;10/12/2026;Soussa;  sweat à capuche ;1;89,900 DT;livraison
+CMD-5216;10-12-2026;Sousse;Casquette;2;22,500;Retrait
+CMD-5217;10/12/2026 11:52;Sfax;Mug personnalisé;1;18,000;Livraison
+CMD-5218;2026-12-10;Nabeul;T-shirt basique;4;35,000 DT;livraison
+CMD-5219;10/12/2026 11:34;Sfax;T-shirt basique;1;35,000;Livraison
+CMD-5220;10-12-2026;Sfax;  casquette ;1;22,500;Retrait
+CMD-5221;10/12/2026;Tunis;  t-shirt basique ;1;35,000;Livraison
+TOTAL;;;;;;

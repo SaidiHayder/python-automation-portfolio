@@ -1,0 +1,5 @@
+# Demo mode uses only the Python standard library.
+# `requests` is needed only for live mode (talking to the Telegram Bot API).
+requests>=2.31
+# Optional, for running the tests
+pytest>=8.0

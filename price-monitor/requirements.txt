@@ -1,0 +1,6 @@
+beautifulsoup4>=4.12
+openpyxl>=3.1
+# Only for live mode (downloading real pages)
+requests>=2.31
+# Optional, for running the tests
+pytest>=8.0

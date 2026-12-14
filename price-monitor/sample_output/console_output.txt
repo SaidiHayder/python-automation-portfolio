@@ -1,0 +1,19 @@
+
+=== Check of 2026-12-09 09:00 (day1) ===
+  First check     Smartphone X5 128 Go             649.000 TND
+  First check     Écouteurs sans fil BT-20          89.900 TND
+  First check     Clé USB 64 Go                     25.500 TND
+  First check     Imprimante jet d'encre IJ-200    329.000 TND
+  First check     Veste en cuir                    459.000 TND
+  First check     Baskets running                  189.000 TND
+  First check     Sac à main                       145.500 TND
+
+=== Check of 2026-12-10 09:00 (day2) ===
+  Price drop      Smartphone X5 128 Go           649.000 -> 599.000 TND  promo shown on page
+  Price increase  Clé USB 64 Go                  25.500 -> 27.900 TND
+  Out of stock    Imprimante jet d'encre IJ-200  329.000 -> 329.000 TND
+  Price drop      Veste en cuir                  459.000 -> 389.000 TND  promo shown on page
+  Back in stock   Baskets running                189.000 -> 189.000 TND
+  Read error      Sac à main                     price not found with selector 'p.product-price ins.now' (page layout changed?)
+
+Saved: output/price_changes.csv, output/price_report.xlsx, output/demo_price_history.csv

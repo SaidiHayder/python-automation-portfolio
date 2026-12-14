@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "orders_today": 4,
+  "revenue_today_tnd": 565.2,
+  "open_orders": 4,
+  "revenue_by_city_tnd": {
+    "Sfax": 409.7,
+    "Tunis": 92.5,
+    "Nabeul": 45.0,
+    "Sousse": 18.0
+  },
+  "alerts": {
+    "urgent": 2,
+    "warning": 3,
+    "info": 3
+  }
+}

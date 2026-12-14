@@ -1,0 +1,18 @@
+{
+  "electro-demo": {
+    "name": "CSS selectors for the ElectroDemo layout",
+    "title": "h1.product-title",
+    "price": "span.price-current",
+    "old_price": "span.price-old",
+    "stock": "p.stock-status",
+    "out_of_stock_words": ["rupture", "épuisé", "indisponible"]
+  },
+  "mode-demo": {
+    "name": "CSS selectors for the ModeDemo layout",
+    "title": "h2[itemprop=name]",
+    "price": "p.product-price ins.now",
+    "old_price": "p.product-price del.was",
+    "stock": "div.availability",
+    "out_of_stock_words": ["épuisé", "rupture", "indisponible"]
+  }
+}

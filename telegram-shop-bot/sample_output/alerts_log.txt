@@ -1,0 +1,65 @@
+🚨 Order TN-1005 has an unknown product code 'XYZ-UNKNOWN'
+------------------------------------------------------------
+🚨 Sweat à capuche gris (L): open orders need 4 but only 3 in stock (short by 1)
+------------------------------------------------------------
+🚨 Mug avec logo: open orders need 1 but only 0 in stock (short by 1)
+------------------------------------------------------------
+⚠️ High-value order TN-1002: 409.700 TND, call the customer to confirm
+------------------------------------------------------------
+⚠️ Low stock: T-shirt blanc (L), 2 left after open orders
+------------------------------------------------------------
+⚠️ Order TN-1004 confirmed 43h ago and not shipped yet
+------------------------------------------------------------
+🛒 New order TN-1001 from Amira B. (Tunis): 92.500 TND
+------------------------------------------------------------
+🛒 New order TN-1002 from Karim S. (Sfax): 409.700 TND
+------------------------------------------------------------
+🛒 New order TN-1005 from Sarra M. (Nabeul): 45.000 TND
+------------------------------------------------------------
+🧾 Order TN-1001  [NEW]
+👤 Amira B.  📍 Tunis  📞 +216 20 000 101
+🕒 10/12/2026 08:42  💳 Cash on delivery
+  • 2 × T-shirt noir (M)  = 70.000 TND
+  • 1 × Casquette rouge  = 22.500 TND
+💰 Total: 92.500 TND
+------------------------------------------------------------
+🧾 Order TN-1002  [NEW]
+👤 Karim S.  📍 Sfax  📞 +216 22 000 202
+🕒 10/12/2026 09:15  💳 Bank transfer
+  • 3 × Sweat à capuche gris (L)  = 269.700 TND
+  • 4 × T-shirt blanc (L)  = 140.000 TND
+💰 Total: 409.700 TND
+------------------------------------------------------------
+🧾 Order TN-1005  [NEW]
+👤 Sarra M.  📍 Nabeul  📞 +216 25 000 505
+🕒 10/12/2026 11:47  💳 Cash on delivery
+  • 2 × Casquette rouge  = 45.000 TND
+  • 1 × ⚠️ unknown product 'XYZ-UNKNOWN'
+💰 Total: 45.000 TND
+------------------------------------------------------------
+> /orders
+📦 5 open order(s):
+  TN-1004  confirmed Gafsa      124.900 TND
+  TN-1001  new       Tunis       92.500 TND
+  TN-1002  new       Sfax       409.700 TND
+  TN-1003  confirmed Sousse      18.000 TND
+  TN-1005  new       Nabeul      45.000 TND
+------------------------------------------------------------
+> /status TN-1004 shipped
+✅ TN-1004 is now SHIPPED
+------------------------------------------------------------
+> /stock
+📊 Stock (in stock / promised / available):
+  T-shirt noir (M): 14 / 2 / 12
+  T-shirt blanc (L): 6 / 4 / 2
+  Sweat à capuche gris (L): 3 / 3 / 0
+  Casquette rouge: 9 / 3 / 6
+  Mug avec logo: 0 / 1 / -1
+------------------------------------------------------------
+📅 Daily summary 2026-12-10
+  Orders today: 4
+  Revenue today: 565.200 TND
+  By city: Sfax 409.700, Tunis 92.500, Nabeul 45.000, Sousse 18.000
+  Open orders: 4
+  Alerts: 2 urgent, 3 warning, 3 info
+------------------------------------------------------------
